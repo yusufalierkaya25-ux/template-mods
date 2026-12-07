@@ -1,3 +1,17 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "yusufalierkaya.ilk-modum",
+	"name": "Ilk Modum",
+	"version": "v1.0.0",
+	"developer": "yusufalierkaya",
+	"description": "GD icin ilk Geode modum"
+}
 #include <Geode/Geode.hpp>
 #include <Geode/modify/MenuLayer.hpp>
 
